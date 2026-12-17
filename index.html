@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b0a"><meta name="description" content="ELALMY STORE - متجر البرامج والتطبيقات والأكواد البرمجية">
+  <title>ELALMY STORE | متجر العالمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">E</span><span>ELALMY<span class="green"> STORE</span><small>YOUR DIGITAL WORLD</small></span></a>
+    <nav><a href="#store">المتجر</a><a href="#categories">الأقسام</a><a href="#about">عن المتجر</a></nav>
+    <div class="head-actions"><button id="accountBtn" class="btn btn-ghost">دخول / حساب</button><button id="adminBtn" class="btn btn-green hidden">لوحة التحكم</button><button id="menuBtn" class="menu-btn">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> عالمك البرمجي في مكان واحد</div>
+        <h1>حمّل أدواتك.<br><span class="gradient-text">وابني عالمك.</span></h1>
+        <p>برامج، تطبيقات، وأكواد برمجية مختارة بعناية. كل اللي تحتاجه كمطور أو صانع محتوى تقني في متجر واحد.</p>
+        <div class="hero-actions"><a class="btn btn-green btn-large" href="#store">استكشف المتجر <b>←</b></a><a class="btn btn-outline btn-large" href="#categories">تصفح الأقسام</a></div>
+        <div class="hero-stats"><div><b>01</b><span>برامج وتطبيقات</span></div><div><b>02</b><span>مشاريع وأكواد</span></div><div><b>∞</b><span>إبداع بلا حدود</span></div></div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="code-window"><div class="window-bar"><span></span><span></span><span></span><label>elalmy.store</label></div><div class="code-lines"><p><i>01</i> <em>const</em> creator = <strong>"ELALMY"</strong>;</p><p><i>02</i> <em>function</em> <b>buildFuture</b>() {</p><p><i>03</i> &nbsp;&nbsp;return <strong>"Your next idea"</strong>;</p><p><i>04</i> }</p><p class="code-glow"><i>05</i> <span>▌</span></p></div><div class="code-foot"><span>● SYSTEM READY</span><span>v 1.0.0</span></div></div><div class="floating-chip chip-top">⌘ <b>CODE</b></div><div class="floating-chip chip-bottom">✦ <b>CREATE</b></div></div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE COLLECTIONS</span><h2>اختار <span class="green">مجالك</span></h2></div><p>كل الأدوات اللي بتدور عليها، متقسمة علشان توصل للي محتاجه بسرعة.</p></div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="all"><span class="cat-icon">✦</span><b>كل المنتجات</b><small>عرض كل المتجر</small></button>
+        <button class="category-card" data-category="windows"><span class="cat-icon">▣</span><b>برامج الكمبيوتر</b><small>Windows & Tools</small></button>
+        <button class="category-card" data-category="android"><span class="cat-icon">◈</span><b>تطبيقات أندرويد</b><small>Android Apps</small></button>
+        <button class="category-card" data-category="code"><span class="cat-icon">{ }</span><b>أكواد برمجية</b><small>Source Code</small></button>
+        <button class="category-card" data-category="web"><span class="cat-icon">⌘</span><b>مشاريع ويب</b><small>Web Projects</small></button>
+      </div>
+    </section>
+
+    <section class="store-section" id="store">
+      <div class="section-heading store-heading"><div><span class="eyebrow">THE DIGITAL STORE</span><h2>أحدث <span class="green">الإضافات</span></h2></div><div class="search-wrap"><span>⌕</span><input id="searchInput" placeholder="ابحث عن برنامج أو كود..."></div></div>
+      <div id="productGrid" class="product-grid"><div class="loading">جاري تحميل المنتجات...</div></div>
+      <div id="emptyState" class="empty-state hidden"><span>⌁</span><h3>لسه مفيش منتجات هنا</h3><p>ارجع قريب أو اختار قسم تاني.</p></div>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-symbol">E<span>.</span></div><div><span class="eyebrow">BUILT BY ELALMY</span><h2>مش مجرد متجر...<br><span class="green">دي مساحة للإبداع.</span></h2><p>ELALMY STORE منصة مستقلة لمشاركة البرامج والتطبيقات والمشاريع البرمجية. هدفنا نخلي الوصول للأدوات والمعرفة أسهل.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">E</span><span>ELALMY<span class="green"> STORE</span><small>YOUR DIGITAL WORLD</small></span></a><span>© <span id="year"></span> ELALMY STORE. جميع الحقوق محفوظة.</span><span class="footer-status"><i></i> MADE WITH PASSION</span></footer>
+
+  <div id="authModal" class="modal hidden"><div class="modal-card"><button class="close" data-close="authModal">×</button><span class="eyebrow">WELCOME BACK</span><h2 id="authTitle">تسجيل الدخول</h2><p class="muted">ادخل لحسابك لمتابعة طلباتك وتنزيلاتك.</p><form id="authForm"><label>البريد الإلكتروني<input id="authEmail" type="email" required placeholder="name@example.com"></label><label>كلمة المرور<input id="authPassword" type="password" required minlength="6" placeholder="••••••••"></label><button class="btn btn-green full" id="authSubmit">دخول</button></form><button id="toggleAuth" class="text-btn">إنشاء حساب جديد</button><p id="authMessage" class="form-message"></p></div></div>
+  <div id="productModal" class="modal hidden"><div class="modal-card product-detail"><button class="close" data-close="productModal">×</button><div id="productDetail"></div></div></div>
+  <div id="ordersModal" class="modal hidden"><div class="modal-card"><button class="close" data-close="ordersModal">×</button><span class="eyebrow">YOUR LIBRARY</span><h2>طلباتي وتنزيلاتي</h2><div id="ordersList"></div></div></div>
+  <div id="toast" class="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
